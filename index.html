@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dia de Parque: filas e roteiros de Orlando</title>
+<meta name="description" content="Filas ao vivo, horários e mapa dos parques da Disney e da Universal em Orlando, com os roteiros do canal Orlando Diferente.">
+<meta name="theme-color" content="#00594f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Dia de Parque">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icone-192.png">
+<link rel="apple-touch-icon" href="icone-192.png">
+<link rel="stylesheet" href="leaflet/leaflet.css">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="topo">
+  <div class="faixa">
+    <div class="linha-topo">
+      <label class="escolha"><span class="so-leitor">Parque</span><select id="parque"></select></label>
+      <button id="atualizar" type="button">Atualizar</button>
+    </div>
+    <p id="estado" class="estado" role="status"></p>
+    <div id="trilho" class="trilho"></div>
+  </div>
+</header>
+<main id="tela" class="faixa" tabindex="-1"></main>
+<nav class="abas" aria-label="Seções" id="abas"></nav>
+<script src="leaflet/leaflet.js"></script>
+<script src="dados.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
